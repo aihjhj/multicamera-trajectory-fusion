@@ -1,0 +1,144 @@
+{
+  "merge_radius": 120,
+  "match_radius": 150,
+  "max_missed": 15,
+  "alpha": 0.3,
+  "cameras": {
+    "A": {
+      "frame_size": [
+        960,
+        540
+      ],
+      "origin": [
+        1603,
+        296
+      ],
+      "plane_size": [
+        470,
+        985
+      ],
+      "corners": [
+        [
+          495,
+          48
+        ],
+        [
+          831,
+          46
+        ],
+        [
+          920,
+          545
+        ],
+        [
+          7,
+          404
+        ]
+      ],
+      "stabilize": false,
+      "start_frame": 0
+    },
+    "B": {
+      "frame_size": [
+        960,
+        540
+      ],
+      "origin": [
+        1437,
+        296
+      ],
+      "plane_size": [
+        450,
+        700
+      ],
+      "corners": [
+        [
+          322,
+          66
+        ],
+        [
+          616,
+          60
+        ],
+        [
+          802,
+          279
+        ],
+        [
+          116,
+          293
+        ]
+      ],
+      "stabilize": false,
+      "start_frame": 0
+    },
+    "C": {
+      "frame_size": [
+        960,
+        540
+      ],
+      "origin": [
+        0,
+        496
+      ],
+      "plane_size": [
+        1750,
+        484
+      ],
+      "corners": [
+        [
+          211,
+          323
+        ],
+        [
+          650,
+          375
+        ],
+        [
+          0,
+          415
+        ],
+        [
+          14,
+          329
+        ]
+      ],
+      "stabilize": true,
+      "start_frame": 0
+    },
+    "D": {
+      "frame_size": [
+        960,
+        540
+      ],
+      "origin": [
+        1880,
+        0
+      ],
+      "plane_size": [
+        1110,
+        640
+      ],
+      "corners": [
+        [
+          250,
+          270
+        ],
+        [
+          656,
+          151
+        ],
+        [
+          913,
+          252
+        ],
+        [
+          414,
+          482
+        ]
+      ],
+      "stabilize": false,
+      "start_frame": 0
+    }
+  }
+}
